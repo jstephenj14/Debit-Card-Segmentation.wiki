@@ -1,3 +1,5 @@
+_Note: My name is John Stephen and I've created these pages to document my project work both at my workplace and otherwise. I am open to updating or improving any of the codes or processes I discuss here so feel free to reach out to me. Happy reading!_
+
 This repository consists of the SAS code that I developed and deployed to perform customer segmentation for one of my clients. The segmentation is done on debit card transaction data.
 
 The repository consists of five main files that detail the entire process, stage by stage. A brief description of the stages as well as accompanying graphs are shown below (the links lead to code deployed for each process):
