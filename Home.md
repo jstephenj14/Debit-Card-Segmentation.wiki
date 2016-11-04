@@ -10,4 +10,11 @@ The repository consists of five main files that detail the entire process, stage
 
 ![](https://s13.postimg.org/uloyyp0t3/Data_Cleaning.png)
 
-[**Stage 3 - Clustering Process**](https://github.com/jstephenj14/Debit-Card-Segmentation/blob/master/Stage%203%20-%20Clustering%20Process.SAS)- After data is cleaned and transformed, the viable number of clusters was identified using
+[**Stage 3 - Clustering Process**](https://github.com/jstephenj14/Debit-Card-Segmentation/blob/master/Stage%203%20-%20Clustering%20Process.SAS)- After data is cleaned and transformed, the viable number of clusters was identified using a macro that runs PROC FASTCLUS for different number of clusters. Seven clusters were chosen to be optimal going by the scree plot below:
+![](https://s16.postimg.org/4mh0ker0l/Clustering_Process.png)
+
+[**Stage 4 -  Cluster Validation**](https://github.com/jstephenj14/Debit-Card-Segmentation/blob/master/Stage%204%20-%20Cluster%20Validation.sas) - Clusters created from Stage 4 are further validated using Andrews Plots and Candisc graphs as shown below:
+![](https://s21.postimg.org/4qrnb9htj/Clustering_Validation.png)
+![](https://s21.postimg.org/d4schoinb/Clustering_Validation_Andrews.png) 
+
+[**Stage 5 - Cluster Profiling**](https://github.com/jstephenj14/Debit-Card-Segmentation/blob/master/Stage%205%20-Cluster%20Profiling.sas) -  Post validation, resultant clusters are profiled in a variety of ways. Profile and star plots created based on standardized values for each of the clusters are shown below:
