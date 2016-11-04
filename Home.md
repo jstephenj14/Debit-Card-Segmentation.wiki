@@ -18,3 +18,17 @@ The repository consists of five main files that detail the entire process, stage
 ![](https://s21.postimg.org/d4schoinb/Clustering_Validation_Andrews.png) 
 
 [**Stage 5 - Cluster Profiling**](https://github.com/jstephenj14/Debit-Card-Segmentation/blob/master/Stage%205%20-Cluster%20Profiling.sas) -  Post validation, resultant clusters are profiled in a variety of ways. Profile and star plots created based on standardized values for each of the clusters are shown below:
+![](https://s11.postimg.org/osa2xz837/Profiling_All.png)
+![](https://s11.postimg.org/e9a38t5f7/Profiling_1.png)
+![](https://s11.postimg.org/89mc55kmr/Profiling_2.png)
+![](https://s11.postimg.org/l2ag52w8j/Profiling_3.png)
+![](https://s11.postimg.org/lt36auylv/Profiling_4.png)
+![](https://s11.postimg.org/gvplpqwmr/Profiling_5.png)
+![](https://s11.postimg.org/jr2owm0mr/Profiling_6.png)
+![](https://s11.postimg.org/fvzau1hgz/Profiling_7.png)
+
+A three dimensional plot based on any three of the five variables may also be plotted used PROC G3D like below:
+![](https://s11.postimg.org/wat86lzg3/3_D_Profile.png)
+
+Subsequent 2 dimensional projections can also be plotted for deeper analysis:
+![](https://s11.postimg.org/bmpze4otv/2_D_Projection_1.png)
